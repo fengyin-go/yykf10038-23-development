@@ -6,6 +6,14 @@
         <p class="page-desc">{{ meta.desc }}</p>
       </div>
       <div class="page-actions">
+        <router-link
+          v-if="meta.key === 'research'"
+          to="/site-survey"
+          class="btn"
+          data-testid="goto-site-survey"
+        >
+          场地勘察预约
+        </router-link>
         <button class="btn primary" data-testid="open-create" type="button" @click="openCreate">
           登记{{ meta.entity }}
         </button>

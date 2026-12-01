@@ -70,3 +70,33 @@ body { margin: 0; background: #f6f8fb; color: #1f2937; }
 .analysis-chart { display: flex; align-items: flex-end; gap: 8px; height: 160px; padding: 12px 0; }
 .analysis-bar { flex: 1; border-radius: 4px 4px 0 0; background: var(--brand); min-width: 24px; position: relative; transition: height 0.4s; }
 .analysis-bar span { position: absolute; bottom: -20px; left: 50%; transform: translateX(-50%); font-size: 10px; color: var(--muted); white-space: nowrap; }
+
+/* 科研样区场地勘察 */
+.survey-block { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin-bottom: 14px; }
+.survey-block h3 { margin: 0 0 10px; font-size: 15px; }
+.muted-line { color: var(--muted); font-size: 12px; margin: 6px 0; }
+.notice-text { color: #1a7f37; background: #eef9f1; border: 1px solid #b7e4c7; border-radius: 6px; padding: 6px 10px; font-size: 13px; }
+.slot-cell { display: flex; flex-wrap: wrap; gap: 6px; }
+.slot-chip { border: 1px solid var(--border); background: #fff; border-radius: 999px; padding: 3px 10px; font-size: 12px; cursor: pointer; }
+.slot-chip.slot-free { border-color: var(--brand); color: var(--brand); }
+.slot-chip.slot-free:hover { background: var(--brand); color: #fff; }
+.slot-chip.slot-taken { border-color: #e4b7b7; color: #b42318; background: #fdf0f0; cursor: not-allowed; }
+.slot-chip.slot-own { border-color: #d7a53b; color: #8a5a00; background: #fff8e6; cursor: not-allowed; }
+.status-pill { display: inline-block; border-radius: 999px; padding: 1px 8px; font-size: 12px; background: #eef2f7; color: #334155; }
+.status-pill.status-待签发 { background: #fff4d6; color: #8a5a00; }
+.status-pill.status-已签发 { background: #e7f0ff; color: #1f4fbf; }
+.status-pill.status-已核验 { background: #e6f6ec; color: #1a7f37; }
+.status-pill.status-已完成 { background: #e8e8f7; color: #3f3f8f; }
+.status-pill.status-时段冲突 { background: #fde8e8; color: #b42318; }
+.status-pill.status-已作废 { background: #eceff3; color: #64748b; }
+.conflict-note { display: block; color: #b42318; font-size: 11px; margin-top: 2px; }
+.check-field { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 13px; }
+.create-field textarea { width: 100%; box-sizing: border-box; border: 1px solid var(--border); border-radius: 6px; padding: 8px; font-family: inherit; }
+.candidate-panel { margin-top: 10px; }
+.modal.wide { width: min(920px, 100%); }
+.detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.detail-grid h4 { margin: 0 0 6px; font-size: 13px; }
+.detail-list { margin: 0; }
+.detail-list dt { font-size: 11px; color: var(--muted); }
+.detail-list dd { font-size: 12px; margin: 0 0 6px; }
+.adjust-list { margin: 0; padding-left: 16px; font-size: 12px; }

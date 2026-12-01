@@ -5,19 +5,28 @@
 """
 from __future__ import annotations
 
+import copy
 from typing import Any
 
 from app.seed import SEED_ROWS
 
+# 以下划线开头的是流程辅助表（样区、勘察申请、回执、检索条件等），
+# 它们参与跨模块业务但不作为独立业务模块出现在概览和模块计数里。
+AUXILIARY_PREFIX = "_"
+
 
 class Store:
     def __init__(self) -> None:
+        self.reset()
+
+    def reset(self) -> None:
+        """恢复到种子数据，供测试和本地演示重置内存状态。"""
         self._tables: dict[str, list[dict[str, Any]]] = {
-            name: [dict(row) for row in rows] for name, rows in SEED_ROWS.items()
+            name: copy.deepcopy(rows) for name, rows in SEED_ROWS.items()
         }
 
     def module_names(self) -> list[str]:
-        return sorted(self._tables)
+        return sorted(name for name in self._tables if not name.startswith(AUXILIARY_PREFIX))
 
     def rows(self, module: str) -> list[dict[str, Any]]:
         return self._tables.setdefault(module, [])

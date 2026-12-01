@@ -8,7 +8,7 @@ class ResearchService(BaseModuleService):
     MODULE = "research"
     ENTITY = "合作项目"
     OPERATION_TERM = "跟踪进度"
-    LIST_FIELDS = ["项目名称", "合作单位", "研究方向", "起止时间", "阶段成果", "研究人员", "项目状态", "备注说明"]
+    LIST_FIELDS = ["项目名称", "合作单位", "研究方向", "起止时间", "阶段成果", "研究人员", "项目负责人", "项目状态", "备注说明"]
     REQUIRED_FIELDS = ["项目名称", "合作单位", "研究方向"]
     STATUS_ORDER = ["草稿", "待跟踪", "进行中", "已结题"]
     ACTION_RULES = {"跟踪进度": "进行中", "调整计划": "待跟踪", "结题归档": "已结题"}
